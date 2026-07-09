@@ -20,4 +20,9 @@ sections:
       title: <u>Master's Students</u>
       text: |
         - Kenji Tomita (M1)
+  - block: markdown
+    content:
+      title: <u>Special Research Students</u>
+      text: |
+        - Mohamed Amine El yagouby (Université de Lorraine / International University of Rabat) (7/1/2026-8/31/2026)
 ---
