@@ -12,7 +12,7 @@ sections:
       title: <u>International Journal Papers</u>
       text: |
         #### <u>2026</u>
-          * D. Kondo, Y. Shibuya, R. S. Yamaguchi, T. Ishihara, Y. Sekiya, T. Nakata, and T. Asami, ''Assessing the Adoption of Email Security Measures After Google's New Sender Guidelines,'' *IEEE Transactions on Network and Service Management*. (Accepted)
+          * D. Kondo, Y. Shibuya, R. S. Yamaguchi, T. Ishihara, Y. Sekiya, T. Nakata, and T. Asami, ''Assessing the Adoption of Email Security Measures After Google's New Sender Guidelines,'' *IEEE Transactions on Network and Service Management*, vol. 23, pp. 5722--5737, 2026.
   - block: markdown
     content:
       title: <u>International Conference Papers</u>
