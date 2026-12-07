@@ -12,14 +12,14 @@ sections:
       title: <u>International Journal Papers</u>
       text: |
         #### <u>2026</u>
-          * Y. Shibuya, D. Kondo, R. S. Yamaguchi, T. Ishihara, Y. Sekiya, T. Nakata, and T. Asami, ''We Want to Quit but Can't: Understanding Organizational Flawed Decision Makings on Email Security Practices,'' *Digital Threats: Research and Practice*, 2026. (Accepted)
+          * Y. Shibuya, D. Kondo, R. S. Yamaguchi, T. Ishihara, Y. Sekiya, T. Nakata, and T. Asami, ''We Want to Quit but Can't: Understanding Organizational Flawed Decision Makings on Email Security Practices,'' *Digital Threats*, vol. 7, no. 4, Dec. 2026.
           * D. Kondo, Y. Shibuya, R. S. Yamaguchi, T. Ishihara, Y. Sekiya, T. Nakata, and T. Asami, ''Assessing the Adoption of Email Security Measures After Google's New Sender Guidelines,'' *IEEE Transactions on Network and Service Management*, vol. 23, pp. 5722--5737, 2026.
   - block: markdown
     content:
       title: <u>International Conference Papers</u>
       text: |
         #### <u>2026</u>
-          * N. Ishikura, D. Kondo, and H. Tode, ''Toward Detecting Stealthy DNS Tunneling Attacks: A Dataset Analysis Perspective,'' in *Proc. 2026 10th Network Traffic Measurement and Analysis Conference (TMA)*, 2026. (Accepted)
+          * N. Ishikura, D. Kondo, and H. Tode, ''Toward Detecting Stealthy DNS Tunneling Attacks: A Dataset Analysis Perspective,'' in *Proc. 2026 10th Network Traffic Measurement and Analysis Conference (TMA)*, 2026.
         #### <u>2025</u>
           * T. Angeli, F. Beck, D. Kondo, I. Chrisment, H. Tode, and H. D. Schotten, ''Demo: SweetsPot: A Distributed Honeypot Federation Platform,'' in *Proc. 2025 IEEE 50th Conference on Local Computer Networks (LCN)*, 2025, pp. 1--4.
           * O. Anser, J. François, I. Chrisment, and D. Kondo, ''TATA: Benchmark NIDS Test Sets Assessment and Targeted Augmentation,'' in *Proc. Computer Security -- ESORICS 2025*, 2025, pp. 21--41.
@@ -31,6 +31,7 @@ sections:
       title: <u>国内会議</u>
       text: |
         #### <u>2026</u>
+          * プロイエット スタロン ジョナタン, 明石 邦夫, 近藤 大嗣, 戸出 英樹, ''SRv6を用いた既存IPネットワークへのICN機能導入の一検討,'' 電子情報通信学会ICN研究会, 2026年12月.
           * 越澤 健, 近藤 大嗣, 戸出 英樹, ''DNSリゾルバのDNSキャッシュポイズニング対抗策普及状況の調査,'' 信学技報, vol. 126, no. 21, NS2026-30, pp. 66--71, 2026年5月.
           * 大西 勘太郎, 近藤 大嗣, 戸出 英樹, ''Graph Neural NetworkによるSSHハニーポット上の攻撃者行動分析,'' 信学技報, vol. 125, no. 385, NS2025-297, pp. 450--455, 2026年3月.
         #### <u>2025</u>
